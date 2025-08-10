@@ -1,0 +1,326 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\gelir\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\gelir\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\controllers\\gelircontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\controllers\\gelircontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\models\\gelirindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\models\\gelirindexviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\gelir\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\gelir\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\gelir\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\gelir\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GelirTablosuDB/True/SqlTable/dbo.Gelirler.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Migrations\\20250810005049_IlkKurlum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Gelir-Gider-TABLOSU\\Migrations\\20250810005049_IlkKurlum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\gelir\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\gelir\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\gelir\\kariniz.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\gelir\\kariniz.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\gelir\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\gelir\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\gelir\\aylikkazanc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\gelir\\aylikkazanc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\models\\gelir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\models\\gelir.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\views\\gelir\\toplamkazanc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\views\\gelir\\toplamkazanc.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|c:\\users\\merty\\onedrive\\desktop\\gelir-gider-tablosu\\gelir-gider-tablosu\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EFCAB40-B230-4B6A-91C8-541A6E0F2CBE}|Gelir-Gider-TABLOSU\\GelirTablosuProjesi.csproj|solutionrelative:gelir-gider-tablosu\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Migrations\\20250809224955_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Gelir-Gider-TABLOSU\\Migrations\\20250809224955_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GelirIndexViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Models\\GelirIndexViewModel.cs",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Models\\GelirIndexViewModel.cs",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Models\\GelirIndexViewModel.cs",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Models\\GelirIndexViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T01:17:02.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Details.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Details.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Details.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Details.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAIwBcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T00:42:00.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Create.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Create.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Create.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Create.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAABYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T00:41:24.136Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Index.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Index.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Index.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Index.cshtml",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAYwFgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T22:57:46.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GelirController.cs",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Controllers\\GelirController.cs",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Controllers\\GelirController.cs",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Controllers\\GelirController.cs",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Controllers\\GelirController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:53:07.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dbo.Gelirler [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/GelirTablosuDB/True/SqlTable/dbo.Gelirler.sql",
+              "ToolTip": "dbo.Gelirler [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-08-10T00:52:08.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAQwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T22:55:47.407Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Program.cs",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Program.cs",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Program.cs",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAnwCAAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:41:58.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Delete.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Delete.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAIwBgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T00:44:52.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Edit.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Edit.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T00:45:06.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20250810005049_IlkKurlum.cs",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Migrations\\20250810005049_IlkKurlum.cs",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Migrations\\20250810005049_IlkKurlum.cs",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Migrations\\20250810005049_IlkKurlum.cs",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Migrations\\20250810005049_IlkKurlum.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-10T00:50:49.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AylikKazanc.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\AylikKazanc.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Gelir\\AylikKazanc.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\AylikKazanc.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Gelir\\AylikKazanc.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-10T00:48:52.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Kariniz.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Kariniz.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Kariniz.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\Kariniz.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Gelir\\Kariniz.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T23:05:15.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ToplamKazanc.cshtml",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\ToplamKazanc.cshtml",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Views\\Gelir\\ToplamKazanc.cshtml",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Views\\Gelir\\ToplamKazanc.cshtml",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Views\\Gelir\\ToplamKazanc.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-09T23:04:53.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Gelir.cs",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Models\\Gelir.cs",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Models\\Gelir.cs",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Models\\Gelir.cs",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Models\\Gelir.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:39:08.939Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "20250809224955_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Migrations\\20250809224955_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Migrations\\20250809224955_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Migrations\\20250809224955_InitialCreate.cs",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Migrations\\20250809224955_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:49:56.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-09T22:41:31.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\appsettings.json",
+              "RelativeDocumentMoniker": "Gelir-Gider-TABLOSU\\appsettings.json",
+              "ToolTip": "C:\\Users\\merty\\OneDrive\\Desktop\\Gelir-Gider-TABLOSU\\Gelir-Gider-TABLOSU\\appsettings.json",
+              "RelativeToolTip": "Gelir-Gider-TABLOSU\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-09T22:41:44.033Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

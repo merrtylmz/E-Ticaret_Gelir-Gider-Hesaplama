@@ -1,0 +1,49 @@
+# Visual Studio ve .NET Core için standart .gitignore dosyası
+
+## Kullanıcıya özel dosyalar
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build sonuçları
+[Bb]in/
+[Oo]bj/
+
+## Rider ve Resharper dosyaları
+.idea/
+*.sln.iml
+*_i.c
+*_p.c
+*_i.h
+*.suo
+*.DotSettings.user
+
+## Visual Studio Code
+.vscode/
+
+## Mac/Linux dosyaları
+.DS_Store
+*.AppleDouble
+*/build/
+*/dist/
+
+## Geçici dosyalar
+*.tmp
+*.bak
+*.cache
+
+## Yerel ayar ve sır dosyaları - GÜVENLİK İÇİN ÇOK ÖNEMLİ
+appsettings.Development.json
+secrets.json
+user-secrets/
+
+## Diğer
+/TestResults
+/publish
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.log
+*.vsp

@@ -1,0 +1,113 @@
+﻿@model GelirTablosuProjesi.Models.GelirIndexViewModel
+@{
+    ViewData["Title"] = "Kontrol Paneli";
+}
+
+<div class="container-fluid">
+
+    <div class="d-sm-flex align-items-center justify-content-between mb-4">
+        <h1 class="h3 mb-0 text-gray-800">Kontrol Paneli</h1>
+    </div>
+
+    <div class="row">
+        <div class="col-xl-3 col-md-6 mb-4">
+            <div class="card border-left-primary shadow h-100 py-2">
+                <div class="card-body">
+                    <div class="row no-gutters align-items-center">
+                        <div class="col mr-2">
+                            <div class="text-xs font-weight-bold text-primary text-uppercase mb-1">
+                                Bu Ayın Kârı
+                            </div>
+                            <div class="h5 mb-0 font-weight-bold text-gray-800">
+                                @Model.BuAylikKar.ToString("C")
+                            </div>
+                        </div>
+                        <div class="col-auto">
+                            <i class="fas fa-calendar fa-2x text-gray-300"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-xl-12 col-lg-12">
+            <div class="card shadow mb-4">
+                <div class="card-header py-3 d-flex flex-row align-items-center justify-content-between">
+                    <h6 class="m-0 font-weight-bold text-primary">Günlük Kâr Grafiği (Son 15 Gün)</h6>
+                </div>
+                <div class="card-body">
+                    <div class="chart-area">
+                        <canvas id="gunlukKarGrafigi"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h3 class="mt-4">Son Satışlar</h3>
+    <a asp-action="Create">Yeni Kayıt Ekle</a>
+    <table class="table table-striped mt-2">
+        <thead>
+            <tr>
+                <th>Platform</th>
+                <th>Satış Fiyatı</th>
+                <th>Toplam Gider</th>
+                <th>Net Kâr</th>
+                <th>Satış Tarihi</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.SonSatislar)
+            {
+                <tr>
+                    <td>@item.Platform</td>
+                    <td>@item.UrunSatisFiyati.ToString("C")</td>
+                    <td>@item.ToplamGider.ToString("C")</td>
+                    <td class="fw-bold">@item.NetKar.ToString("C")</td>
+                    <td>@item.SatisTarihi.ToString("g")</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.Id">Edit</a> |
+                        <a asp-action="Details" asp-route-id="@item.Id">Details</a> |
+                        <a asp-action="Delete" asp-route-id="@item.Id">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+
+@section Scripts {
+    <script>
+        // Sayfa yüklendiğinde grafiği çiz
+        document.addEventListener("DOMContentLoaded", function() {
+            const ctx = document.getElementById('gunlukKarGrafigi');
+
+            new Chart(ctx, {
+                type: 'line', // Grafik tipi: çizgi
+                data: {
+                    // Controller'dan gelen tarih etiketlerini kullanıyoruz
+                    labels: @Html.Raw(Json.Serialize(Model.GrafikTarihEtiketleri)),
+                    datasets: [{
+                        label: 'Günlük Net Kâr',
+                        // Controller'dan gelen günlük kâr verilerini kullanıyoruz
+                        data: @Html.Raw(Json.Serialize(Model.GrafikGunlukKarlar)),
+                        fill: false,
+                        borderColor: 'rgb(75, 192, 192)',
+                        tension: 0.1
+                    }]
+                },
+                options: {
+                    scales: {
+                        y: {
+                            beginAtZero: true
+                        }
+                    }
+                }
+            });
+        });
+    </script>
+}

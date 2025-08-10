@@ -1,0 +1,72 @@
+﻿
+@model GelirTablosuProjesi.Models.Gelir
+
+@{
+    ViewData["Title"] = "Yeni Gelir Ekle";
+}
+
+<h1>Yeni Gelir Kaydı</h1>
+
+<h4>Gelir Bilgileri</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Create">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Platform" class="control-label"></label>
+                <select asp-for="Platform" class="form-control">
+                    <option value="">-- Platform Seçin --</option>
+                    <option value="Hepsiburada">Hepsiburada</option>
+                    <option value="Trendyol">Trendyol</option>
+                </select>
+                <span asp-validation-for="Platform" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="UrunSatisFiyati" class="control-label"></label>
+                <input asp-for="UrunSatisFiyati" class="form-control" />
+                <span asp-validation-for="UrunSatisFiyati" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="KomisyonOrani" class="control-label"></label>
+                <input asp-for="KomisyonOrani" class="form-control" />
+                <span asp-validation-for="KomisyonOrani" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="StopajOrani" class="control-label"></label>
+                <input asp-for="StopajOrani" class="form-control" />
+                <span asp-validation-for="StopajOrani" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="KargoUcreti" class="control-label"></label>
+                <input asp-for="KargoUcreti" class="form-control" />
+                <span asp-validation-for="KargoUcreti" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="PaketlemeGideri" class="control-label"></label>
+                <input asp-for="PaketlemeGideri" class="form-control" />
+                <span asp-validation-for="PaketlemeGideri" class="text-danger"></span>
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Oluştur" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>
+
+<div>
+    <a asp-action="Index">Listeye Geri Dön</a>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
